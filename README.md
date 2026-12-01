@@ -1,10 +1,16 @@
-You should open 2 terminals
-1. Write the command:
+You should open two terminals
+1. Enter the command:
+   ```
    cd <downloaded_folder_with_this_project>
-2. In the line below write the command:
+   ```
+3. In the next line, run:
+   ```
    nodemon server.js
-Repeat step 1-2 for the another terminal, but instead of server.js, you should write
+   ```
+Repeat step 1-2 for the other terminal, but instead of server.js, run:
+   ```
    nodemon index.js
-3. Open links in the browser:
-   http://localhost:4000/
-   http://localhost:3000/
+   ```
+5. Open the links in the browser:
+   [http://localhost:4000/](http://localhost:4000/)
+   [http://localhost:3000/](http://localhost:3000/)
