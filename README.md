@@ -7,7 +7,7 @@ You should open two terminals
    ```
    nodemon server.js
    ```
-Repeat step 1-2 for the other terminal, but instead of server.js, run:
+Repeat steps 1-2 for the other terminal, but instead of server.js, run:
    ```
    nodemon index.js
    ```
